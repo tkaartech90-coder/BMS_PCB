@@ -1,0 +1,2 @@
+# BMS_PCB
+TKAAR Pack BMS - 16S LFP, 51.2 V, 100 Ah, 50 A (0.5C)
